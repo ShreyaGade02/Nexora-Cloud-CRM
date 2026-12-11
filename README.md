@@ -160,19 +160,7 @@ When a related opportunity reaches the Negotiate stage, another automated task i
 
 Finally, reports and dashboards help track lead performance, opportunity stages, and expected revenue.
 
-6. Project Structure
-
-nexora-cloud-crm/
-├── README.md
-└── screenshots/
-    ├── lead-follow-up-flow.png
-    ├── opportunity-follow-up-flow.png
-    ├── lead-scoring-formula.png
-    ├── close-date-validation.png
-    ├── duplicate-rule-alert.png
-    └── sales-crm-dashboard.png
-
-7. Skills Demonstrated
+6. Skills Demonstrated
 
 - Salesforce CRM configuration
 
@@ -192,20 +180,6 @@ nexora-cloud-crm/
 
 - CRM data quality and sales-process understanding
 
-8. Project Environment and Scope
+7. Project Environment and Scope
 
 This project was developed independently in Salesforce Playground using sample data for learning and demonstration purposes. It demonstrates hands-on configuration experience and is not a production deployment or client implementation.
-
-9. Future Enhancements
-
-- Potential future improvements include:
-
-- Additional automation for sales activity reminders.
-
-- Enhanced reporting for lead conversion and opportunity outcomes.
-
-- More advanced validation and data quality scenarios.
-
-- Documented testing scenarios and expected results.
-
-- Salesforce metadata deployment and version control.
